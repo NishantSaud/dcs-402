@@ -1,0 +1,17 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "charts-gallery",
+      "runtimeExecutable": "/Users/nishantsaud/dcs 402/NASDAQ_Storytelling_Project/.venv/bin/python",
+      "runtimeArgs": ["-m", "http.server", "8765", "--bind", "127.0.0.1", "--directory", "/Users/nishantsaud/dcs 402/NASDAQ_Storytelling_Project/exports/interactive_html"],
+      "port": 8765
+    },
+    {
+      "name": "dashboard",
+      "runtimeExecutable": "/Users/nishantsaud/dcs 402/NASDAQ_Storytelling_Project/.venv/bin/python",
+      "runtimeArgs": ["/Users/nishantsaud/dcs 402/NASDAQ_Storytelling_Project/dashboard/app.py"],
+      "port": 8050
+    }
+  ]
+}

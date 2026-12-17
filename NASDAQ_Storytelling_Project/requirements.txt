@@ -1,0 +1,37 @@
+# NASDAQ-100 Storytelling Project — tested on Python 3.12
+# Install: python3.12 -m venv .venv && .venv/bin/pip install -r requirements.txt
+
+# Data
+pandas>=2.2
+numpy>=1.26
+pyarrow>=16.0          # Parquet storage for the processed dataset
+
+# External data acquisition (QQQ benchmark, sector labels)
+yfinance>=0.2.50
+requests>=2.31
+lxml>=5.0              # HTML table parsing for the GICS sector table
+
+# Statistics
+scipy>=1.13
+statsmodels>=0.14
+scikit-learn>=1.5
+
+# Visualisation
+plotly>=5.24
+kaleido>=0.2.1         # static PNG/SVG export of Plotly figures for the slides
+pytest>=8              # tests (tests/)
+matplotlib>=3.9
+seaborn>=0.13
+
+# Dashboard
+dash>=4.0                       # tested on 4.5 (Dash 4 redesigned the dcc dropdown and date picker)
+dash-bootstrap-components>=2.0
+dash-ag-grid>=33.0              # interactive tables; needs the v33+ theming API and row-selection options
+
+# Presentation
+python-pptx>=1.0       # PPTX generation with native, editable charts
+
+# Notebooks
+jupyterlab>=4.2
+nbformat>=5.10
+ipykernel>=6.29

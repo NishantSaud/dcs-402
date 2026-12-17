@@ -1,0 +1,120 @@
+{
+  "meta": {
+    "start": "2000-01-03",
+    "end": "2026-02-18",
+    "years": 26.1,
+    "n_rows_raw": 514075,
+    "n_tickers_raw": 100,
+    "n_tickers_analysis": 98,
+    "n_trading_days": 6571,
+    "n_long_lived": 82
+  },
+  "hook": {
+    "survivors_final_value": 127.39,
+    "qqq_final_value": 7.57,
+    "survivors_cagr": 20.4,
+    "qqq_cagr": 8.1,
+    "money_ratio": 16.8
+  },
+  "survivorship": {
+    "yearly_2000_2002": {
+      "2000": {
+        "survivors": 14.1,
+        "qqq": -38.4
+      },
+      "2001": {
+        "survivors": 22.8,
+        "qqq": -33.3
+      },
+      "2002": {
+        "survivors": -16.6,
+        "qqq": -37.4
+      }
+    },
+    "qqq_fall_from_2000_peak": -83.0,
+    "qqq_years_to_regain_2000_peak": 14.9,
+    "qqq_recovery_date": "2015-02-20",
+    "gap_by_start_year": {
+      "2000": 12.3,
+      "2003": 6.8,
+      "2005": 6.6,
+      "2010": 5.9,
+      "2015": 4.9,
+      "2020": 3.2
+    }
+  },
+  "concentration": {
+    "cohort_size": 55,
+    "top5": [
+      "NVDA",
+      "MNST",
+      "ODFL",
+      "AAPL",
+      "IDXX"
+    ],
+    "top5_share": 78.0,
+    "stocks_for_half": 2,
+    "median_multiple": 16.0,
+    "mean_multiple": 118.0,
+    "nvda_multiple": 2090.0,
+    "top5_share_by_cohort": {
+      "2000": 78.0,
+      "2005": 60.0,
+      "2010": 46.0
+    }
+  },
+  "price_of_winning": {
+    "median_max_drawdown": -76.0,
+    "n_fell_80": 42,
+    "drawdowns": {
+      "NVDA": -89.0,
+      "AMZN": -93.0,
+      "AAPL": -81.0,
+      "NFLX": -82.0,
+      "MELI": -89.0
+    },
+    "nvda_pct_days_20_below_peak": 62.0,
+    "median_pct_days_20_below_peak": 48.0,
+    "dotcom_years_to_recover": {
+      "MU": 21.5,
+      "AMD": 19.5,
+      "INTC": 17.5,
+      "MSFT": 14.5
+    },
+    "dotcom_n_fell_80": 15,
+    "dotcom_cohort": 55
+  },
+  "crash_correlation": {
+    "n_bear_markets": 13,
+    "rose_all": 9,
+    "wilcoxon_p_all": 0.016,
+    "since_2003_n": 7,
+    "since_2003_rose": 7,
+    "since_2003_sign_p": 0.0078,
+    "since_2003_median_change": 0.21,
+    "covid_before": 0.31,
+    "covid_during": 0.79
+  },
+  "narrow_market": {
+    "as_of": "2026-02-18",
+    "qqq_below_peak": -5.0,
+    "n_stocks_20_below_peak": 54,
+    "by_year": {
+      "2023": {
+        "qqq": 54.9,
+        "median_stock": 37.2,
+        "share_beating_qqq": 40.0
+      },
+      "2024": {
+        "qqq": 25.6,
+        "median_stock": 9.0,
+        "share_beating_qqq": 24.0
+      },
+      "2025": {
+        "qqq": 20.8,
+        "median_stock": 8.3,
+        "share_beating_qqq": 29.0
+      }
+    }
+  }
+}

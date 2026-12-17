@@ -1,0 +1,101 @@
+Ticker,company,sector,industry,country,icb_industry,icb_subsector,in_index_at_fetch,fetched_on
+AAPL,Apple Inc.,Technology,Consumer Electronics,United States,Technology,Computer Hardware,True,2026-12-14
+ABNB,"Airbnb, Inc.",Consumer Cyclical,Travel Services,United States,Consumer Discretionary,Diversified Commercial Services,True,2026-12-14
+ADBE,Adobe Inc.,Technology,Software - Application,United States,Technology,Software,True,2026-12-14
+ADI,"Analog Devices, Inc.",Technology,Semiconductors,United States,Technology,Semiconductors,True,2026-12-14
+ADP,"Automatic Data Processing, Inc.",Technology,Software - Application,United States,Industrials,Diversified Commercial Services,True,2026-12-14
+ADSK,"Autodesk, Inc.",Technology,Software - Application,United States,Technology,Software,True,2026-12-14
+AEP,"American Electric Power Company, Inc.",Utilities,Utilities - Regulated Electric,United States,Utilities,Electric Utilities,True,2026-12-14
+AMAT,"Applied Materials, Inc.",Technology,Semiconductor Equipment & Materials,United States,Technology,Semiconductors,True,2026-12-14
+AMD,"Advanced Micro Devices, Inc.",Technology,Semiconductors,United States,Technology,Semiconductors,True,2026-12-14
+AMGN,Amgen Inc.,Healthcare,Drug Manufacturers - General,United States,Health Care,Biotechnology,True,2026-12-14
+AMZN,"Amazon.com, Inc.",Consumer Cyclical,Internet Retail,United States,Consumer Discretionary,Catalog/Specialty Distribution,True,2026-12-14
+APP,AppLovin Corporation,Communication Services,Advertising Agencies,United States,Technology,Software,True,2026-12-14
+ARM,Arm Holdings plc,Technology,Semiconductors,United Kingdom,Technology,Semiconductors,True,2026-12-14
+ASML,ASML Holding N.V.,Technology,Semiconductor Equipment & Materials,Netherlands,Technology,Industrial Machinery,True,2026-12-14
+AVGO,Broadcom Inc.,Technology,Semiconductors,United States,Technology,Semiconductors,True,2026-12-14
+AZN,AstraZeneca PLC,Healthcare,Drug Manufacturers - General,United Kingdom,,,False,2026-12-14
+BIIB,Biogen Inc.,Healthcare,Drug Manufacturers - General,United States,,,False,2026-12-14
+BKNG,Booking Holdings Inc.,Consumer Cyclical,Travel Services,United States,Consumer Discretionary,Transportation Services,True,2026-12-14
+BKR,Baker Hughes Company,Energy,Oil & Gas Equipment & Services,United States,Energy,Oil Equipment & Services,True,2026-12-14
+CCEP,Coca-Cola Europacific Partners PLC,Consumer Defensive,Beverages - Non-Alcoholic,United Kingdom,Consumer Staples,Soft Drinks,True,2026-12-14
+CDNS,"Cadence Design Systems, Inc.",Technology,Software - Application,United States,Technology,Software,True,2026-12-14
+CDW,CDW Corporation,Technology,Information Technology Services,United States,,,False,2026-12-14
+CEG,Constellation Energy Corporation,Utilities,Utilities - Independent Power Producers,United States,Utilities,Electric Utilities,True,2026-12-14
+CHTR,"Charter Communications, Inc.",Communication Services,Telecom Services,United States,,,False,2026-12-14
+CMCSA,Comcast Corporation,Communication Services,Telecom Services,United States,Telecommunications,Cable & Other Pay Television Services,True,2026-12-14
+COIN,"Coinbase Global, Inc.",Financial Services,Financial Data & Stock Exchanges,United States,,,False,2026-12-14
+COST,Costco Wholesale Corporation,Consumer Defensive,Discount Stores,United States,Consumer Discretionary,Department/Specialty Retail Stores,True,2026-12-14
+CPRT,"Copart, Inc.",Industrials,Specialty Business Services,United States,Consumer Discretionary,Retail,True,2026-12-14
+CRWD,"CrowdStrike Holdings, Inc.",Technology,Software - Infrastructure,United States,Technology,Software,True,2026-12-14
+CSGP,"CoStar Group, Inc.",Real Estate,Real Estate Services,United States,,,False,2026-12-14
+CTAS,Cintas Corporation,Industrials,Specialty Business Services,United States,Industrials,Garments & Clothing,True,2026-12-14
+CTSH,Cognizant Technology Solutions Corporation,Technology,Information Technology Services,United States,,,False,2026-12-14
+DASH,"DoorDash, Inc.",Consumer Cyclical,Internet Retail,United States,Technology,Software,True,2026-12-14
+DDOG,"Datadog, Inc.",Technology,Software - Application,United States,Technology,Software,True,2026-12-14
+DLTR,"Dollar Tree, Inc.",Consumer Defensive,Discount Stores,United States,,,False,2026-12-14
+DXCM,"DexCom, Inc.",Healthcare,Medical Devices,United States,Health Care,Medical/Dental Instruments,True,2026-12-14
+EA,Electronic Arts Inc,Communication Services,Electronic Gaming & Multimedia,United States,,,False,2026-12-14
+EXC,Exelon Corporation,Utilities,Utilities - Regulated Electric,United States,Utilities,Power Generation,True,2026-12-14
+FANG,"Diamondback Energy, Inc.",Energy,Oil & Gas E&P,United States,Energy,Oil & Gas Production,True,2026-12-14
+FAST,Fastenal Company,Industrials,Industrial Distribution,United States,Industrials,Construction & Materials,True,2026-12-14
+FTNT,"Fortinet, Inc.",Technology,Software - Infrastructure,United States,Technology,Computer Peripheral Equipment,True,2026-12-14
+GEHC,GE HealthCare Technologies Inc.,Healthcare,Medical Devices,United States,Health Care,Medical Electronics,True,2026-12-14
+GFS,GLOBALFOUNDRIES Inc.,Technology,Semiconductors,United States,,,False,2026-12-14
+GILD,"Gilead Sciences, Inc.",Healthcare,Drug Manufacturers - General,United States,Health Care,Biotechnology,True,2026-12-14
+GOOG,Alphabet Inc.,Communication Services,Internet Content & Information,United States,Technology,Software,True,2026-12-14
+GOOGL,Alphabet Inc.,Communication Services,Internet Content & Information,United States,Technology,Software,True,2026-12-14
+HON,Honeywell International Inc.,Industrials,Conglomerates,United States,Industrials,Diversified Industrials,True,2026-12-14
+IDXX,"IDEXX Laboratories, Inc.",Healthcare,Diagnostics & Research,United States,Health Care,Biotechnology,True,2026-12-14
+INTC,Intel Corporation,Technology,Semiconductors,United States,Technology,Semiconductors,True,2026-12-14
+INTU,Intuit Inc.,Technology,Software - Application,United States,Technology,Computer Software,True,2026-12-14
+ISRG,"Intuitive Surgical, Inc.",Healthcare,Medical Instruments & Supplies,United States,Health Care,Industrial Specialties,True,2026-12-14
+KDP,Keurig Dr Pepper Inc.,Consumer Defensive,Beverages - Non-Alcoholic,United States,Consumer Staples,Soft Drinks,True,2026-12-14
+KHC,The Kraft Heinz Company,Consumer Defensive,Packaged Foods,United States,,,False,2026-12-14
+KLAC,KLA Corporation,Technology,Semiconductor Equipment & Materials,United States,Technology,Electronic Components,True,2026-12-14
+LIN,Linde plc,Basic Materials,Specialty Chemicals,United Kingdom,Basic Materials,Major Chemicals,True,2026-12-14
+LRCX,Lam Research Corporation,Technology,Semiconductor Equipment & Materials,United States,Technology,Industrial Machinery,True,2026-12-14
+LULU,lululemon athletica inc.,Consumer Cyclical,Apparel Retail,Canada,,,False,2026-12-14
+MAR,"Marriott International, Inc.",Consumer Cyclical,Lodging,United States,Consumer Discretionary,Hotels/Resorts,True,2026-12-14
+MCHP,Microchip Technology Incorporated,Technology,Semiconductors,United States,Technology,Semiconductors,True,2026-12-14
+MDB,"MongoDB, Inc.",Technology,Software - Infrastructure,United States,,,False,2026-12-14
+MDLZ,"Mondelez International, Inc.",Consumer Defensive,Confectioners,United States,Consumer Staples,Packaged Foods,True,2026-12-14
+MELI,"MercadoLibre, Inc.",Consumer Cyclical,Internet Retail,Uruguay,Consumer Discretionary,Catalog/Specialty Distribution,True,2026-12-14
+META,"Meta Platforms, Inc.",Communication Services,Internet Content & Information,United States,Technology,Software,True,2026-12-14
+MNST,Monster Beverage Corporation,Consumer Defensive,Beverages - Non-Alcoholic,United States,Consumer Staples,Soft Drinks,True,2026-12-14
+MRNA,"Moderna, Inc.",Healthcare,Biotechnology,United States,Health Care,Biotechnology,True,2026-12-14
+MRVL,"Marvell Technology, Inc.",Technology,Semiconductors,United States,Technology,Semiconductors,True,2026-12-14
+MSFT,Microsoft Corporation,Technology,Software - Infrastructure,United States,Technology,Software,True,2026-12-14
+MU,"Micron Technology, Inc.",Technology,Semiconductors,United States,Technology,Semiconductors,True,2026-12-14
+NFLX,"Netflix, Inc.",Communication Services,Entertainment,United States,Consumer Discretionary,Consumer Electronics,True,2026-12-14
+NVDA,NVIDIA Corporation,Technology,Semiconductors,United States,Technology,Semiconductors,True,2026-12-14
+NXPI,NXP Semiconductors N.V.,Technology,Semiconductors,Netherlands,Technology,Semiconductors,True,2026-12-14
+ODFL,"Old Dominion Freight Line, Inc.",Industrials,Trucking,United States,Industrials,Trucking,True,2026-12-14
+ON,ON Semiconductor Corporation,Technology,Semiconductors,United States,,,False,2026-12-14
+ORLY,"O'Reilly Automotive, Inc.",Consumer Cyclical,Auto Parts,United States,Consumer Discretionary,Specialty Retailers,True,2026-12-14
+PANW,"Palo Alto Networks, Inc.",Technology,Software - Infrastructure,United States,Technology,Computer Peripheral Equipment,True,2026-12-14
+PAYX,"Paychex, Inc.",Technology,Software - Application,United States,Industrials,Diversified Commercial Services,True,2026-12-14
+PCAR,PACCAR Inc,Industrials,Farm & Heavy Construction Machinery,United States,Consumer Discretionary,Motor Vehicles,True,2026-12-14
+PDD,PDD Holdings Inc.,Consumer Cyclical,Internet Retail,Ireland,Technology,EDP Services,True,2026-12-14
+PEP,"PepsiCo, Inc.",Consumer Defensive,Beverages - Non-Alcoholic,United States,Consumer Staples,Soft Drinks,True,2026-12-14
+PLTR,Palantir Technologies Inc.,Technology,Software - Infrastructure,United States,Technology,Software,True,2026-12-14
+PYPL,"PayPal Holdings, Inc.",Financial Services,Credit Services,United States,Industrials,Diversified Commercial Services,True,2026-12-14
+QCOM,QUALCOMM Incorporated,Technology,Semiconductors,United States,Technology,Semiconductors,True,2026-12-14
+REGN,"Regeneron Pharmaceuticals, Inc.",Healthcare,Biotechnology,United States,Health Care,Biotechnology,True,2026-12-14
+ROP,"Roper Technologies, Inc.",Technology,Software - Application,United States,Technology,Software,True,2026-12-14
+ROST,"Ross Stores, Inc.",Consumer Cyclical,Apparel Retail,United States,Consumer Discretionary,Clothing/Shoe/Accessory Stores,True,2026-12-14
+SBUX,Starbucks Corporation,Consumer Cyclical,Restaurants,United States,Consumer Discretionary,Restaurants,True,2026-12-14
+SMCI,"Super Micro Computer, Inc.",Technology,Computer Hardware,United States,,,False,2026-12-14
+SNPS,"Synopsys, Inc.",Technology,Software - Infrastructure,United States,Technology,Software,True,2026-12-14
+TEAM,Atlassian Corporation,Technology,Software - Application,Australia,,,False,2026-12-14
+TMUS,"T-Mobile US, Inc.",Communication Services,Telecom Services,United States,Telecommunications,Telecommunications Services,True,2026-12-14
+TSLA,"Tesla, Inc.",Consumer Cyclical,Auto Manufacturers,United States,Consumer Discretionary,Automobiles & Parts,True,2026-12-14
+TTD,"The Trade Desk, Inc.",Communication Services,Advertising Agencies,United States,,,False,2026-12-14
+TTWO,"Take-Two Interactive Software, Inc.",Communication Services,Electronic Gaming & Multimedia,United States,Consumer Discretionary,Miscellaneous Amusement & Recreation Services,True,2026-12-14
+TXN,Texas Instruments Incorporated,Technology,Semiconductors,United States,Technology,Semiconductors,True,2026-12-14
+VRSK,"Verisk Analytics, Inc.",Industrials,Consulting Services,United States,,,False,2026-12-14
+VRTX,Vertex Pharmaceuticals Incorporated,Healthcare,Biotechnology,United States,Health Care,Biotechnology,True,2026-12-14
+WBD,Warner Bros. Discovery Inc,Communication Services,Entertainment,United States,,,False,2026-12-14
+WDAY,"Workday, Inc.",Technology,Software - Application,United States,Technology,Software,True,2026-12-14
+XEL,Xcel Energy Inc.,Utilities,Utilities - Regulated Electric,United States,Utilities,Conventional Electricity,True,2026-12-14
+ZS,"Zscaler, Inc.",Technology,Software - Infrastructure,United States,,,False,2026-12-14
